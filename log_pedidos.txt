@@ -1,0 +1,9 @@
+=== LOG DE PEDIDOS ===
+2025-11-03 12:04:07 - Cocinero 3 completó Pedido #3: Ensalada César
+2025-11-03 12:04:08 - Cocinero 2 completó Pedido #2: Pasta Carbonara
+2025-11-03 12:04:08 - Cocinero 1 completó Pedido #1: Pizza Margarita
+2025-11-03 12:04:08 - Cocinero 3 completó Pedido #4: Hamburguesa Completa
+2025-11-03 12:04:09 - Cocinero 1 completó Pedido #6: Paella Valenciana
+2025-11-03 12:04:10 - Cocinero 3 completó Pedido #7: Lasaña Boloñesa
+2025-11-03 12:04:10 - Cocinero 2 completó Pedido #5: Sushi Variado
+2025-11-03 12:04:11 - Cocinero 1 completó Pedido #8: Tacos Mexicanos
